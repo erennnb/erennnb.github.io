@@ -43,7 +43,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     <section id="top" aria-labelledby="hero-title" className="pt-14">
       <div className="cells md:grid-cols-12">
         {/* Kimlik + başlık + tanıtım */}
-        <div className="flex flex-col justify-between gap-12 px-5 pb-8 pt-10 md:col-span-8 md:px-6 md:pb-10 md:pt-14">
+        <div className="flex flex-col justify-between gap-12 px-5 pb-8 pt-10 md:col-span-7 md:px-6 md:pb-10 md:pt-14 lg:col-span-8">
           <p className="label flex flex-wrap gap-x-3 gap-y-1">
             <span className="text-fg">{t(site.role, lang)}</span>
             <span aria-hidden className="text-muted">
@@ -67,7 +67,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         </div>
 
         {/* Bilgi sütunu: teknik çizimdeki antet gibi */}
-        <dl className="cells md:col-span-4">
+        <dl className="cells md:col-span-5 lg:col-span-4">
           {facts.map((f) => (
             <div key={f.term} className="pad flex flex-col justify-between gap-3">
               <dt lang={f.en ? "en" : undefined} className="label label-strong">
@@ -79,7 +79,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         </dl>
 
         {/* Alt sıra: şu an · son çalışma · keşfet */}
-        <div className="pad flex flex-col gap-3 md:col-span-4">
+        <div className="pad flex flex-col gap-3 md:col-span-6 lg:col-span-4">
           <h2 className="subhead">{dict.hero.now}</h2>
           <p className="text-[0.9375rem] leading-relaxed text-fg-2">{t(site.about.now, lang)}</p>
         </div>
@@ -87,7 +87,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         {latest && (
           <Link
             href={`/${lang}/work/${latest.slug}/`}
-            className="group pad flex items-center gap-5 transition-colors duration-150 hover:bg-bg-2 md:col-span-4"
+            className="group pad flex items-center gap-5 transition-colors duration-150 hover:bg-bg-2 md:col-span-6 lg:col-span-4"
           >
             <span className="relative block aspect-[1.6] w-28 shrink-0 overflow-hidden bg-bg-2 md:w-32">
               <Image
@@ -118,7 +118,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
 
         <Link
           href={`/${lang}/#work`}
-          className="group pad flex items-center justify-between gap-4 transition-colors duration-150 hover:bg-bg-2 md:col-span-4"
+          className="group pad flex items-center justify-between gap-4 transition-colors duration-150 hover:bg-bg-2 md:col-span-12 lg:col-span-4"
         >
           <span className="subhead">{dict.hero.explore}</span>
           <ArrowDown

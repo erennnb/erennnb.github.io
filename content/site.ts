@@ -56,8 +56,8 @@ export const site = {
         en: "I'm teaching myself C, KiCad and now STM32 by building projects. When I design a board, I pick parts from the datasheet and check each decision with calculations and LTspice simulation. On the E1 power input stage, for example, I used a P-MOSFET instead of a series diode for reverse-polarity protection and cut the loss from 1.4 W to 0.1 W.",
       },
       {
-        tr: "Her projeyi; hesaplarıyla, yaptığım hatalarla ve öğrendiklerimle birlikte GitHub'da belgeliyorum.",
-        en: "I document every project on GitHub, together with the calculations, the mistakes I made and what I learned.",
+        tr: "Projelerimi GitHub'da; hesaplarıyla, yaptığım hatalarla ve öğrendiklerimle birlikte belgeliyorum.",
+        en: "I document my projects on GitHub, together with the calculations, the mistakes I made and what I learned.",
       },
     ] satisfies L[],
     direction: {

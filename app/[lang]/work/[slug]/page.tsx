@@ -89,9 +89,9 @@ export default async function WorkPage({ params }: PageProps<"/[lang]/work/[slug
     meta.push({
       term: dict.work.repo,
       value: (
-        <a href={project.repo} target="_blank" rel="noopener noreferrer" className="link-u inline-flex items-center gap-1">
+        <a href={project.repo} target="_blank" rel="noopener noreferrer" className="link-u">
           {project.repo.replace("https://github.com/", "")}
-          <ArrowUpRight aria-hidden strokeWidth={1.5} className="size-3.5" />
+          <ArrowUpRight aria-hidden strokeWidth={1.5} className="ml-1 inline size-3.5 align-[-0.1em]" />
         </a>
       ),
     });
@@ -130,9 +130,9 @@ export default async function WorkPage({ params }: PageProps<"/[lang]/work/[slug
           </div>
           <dl className="cells md:col-span-4">
             {meta.map((m) => (
-              <div key={m.term} className="pad flex flex-col justify-between gap-2">
+              <div key={m.term} className="pad flex min-w-0 flex-col justify-between gap-2">
                 <dt className="label label-strong">{m.term}</dt>
-                <dd className="text-[0.9375rem] text-fg">{m.value}</dd>
+                <dd className="text-[0.9375rem] text-fg [overflow-wrap:anywhere]">{m.value}</dd>
               </div>
             ))}
           </dl>
