@@ -1,0 +1,102 @@
+// Arayüz metinleri — Türkçe
+const tr = {
+  meta: {
+    title: "Eren Beşkaya — Elektronik, gömülü sistemler ve PCB tasarımı",
+    notesTitle: "Notlar",
+    notesDescription: "Projeler, öğrendiklerim ve çalışma notlarım.",
+  },
+  nav: {
+    work: "Çalışmalar",
+    about: "Hakkımda",
+    expertise: "Yetkinlik",
+    journey: "Yolculuk",
+    notes: "Notlar",
+    contact: "İletişim",
+    menu: "Menü",
+    close: "Kapat",
+    home: "Ana sayfaya dön",
+    skip: "İçeriğe geç",
+    language: "Dil",
+  },
+  hero: {
+    explore: "Çalışmalarımı incele",
+    location: "Konum",
+    availability: "Durum",
+    cv: "CV",
+  },
+  sections: {
+    work: "Seçilmiş Çalışmalar",
+    workIndex: "Diğer çalışmalar",
+    about: "Hakkımda",
+    expertise: "Yetkinlik",
+    journey: "Yolculuk",
+    contact: "İletişim",
+    notes: "Notlar",
+  },
+  work: {
+    viewProject: "Projeyi incele",
+    repo: "GitHub reposu",
+    year: "Yıl",
+    category: "Kategori",
+    status: "Durum",
+    stack: "Teknolojiler",
+    noImage: "Görsel — placeholder",
+  },
+  categories: {
+    pcb: "PCB Tasarımı & Elektronik",
+    embedded: "Gömülü Sistemler",
+    software: "Yazılım Geliştirme",
+    experiments: "Mühendislik Deneyleri",
+  },
+  status: {
+    done: "Tasarım tamamlandı",
+    "in-progress": "Devam ediyor",
+    "on-hold": "Beklemede",
+    developing: "Geliştiriliyor",
+    unspecified: "Durum belirtilmedi",
+  },
+  detail: {
+    back: "Tüm çalışmalar",
+    problem: "Problem / motivasyon",
+    approach: "Tasarım yaklaşımı",
+    technologies: "Kullanılan teknolojiler",
+    process: "Geliştirme süreci",
+    result: "Sonuç",
+    lessons: "Öğrendiklerim",
+    gallery: "Ek görseller",
+    related: "İlgili projeler",
+    specs: "Özellikler",
+    placeholder: "Bu bölüm henüz yazılmadı — placeholder.",
+    noGallery: "Bu proje için henüz görsel eklenmedi — placeholder.",
+  },
+  about: {
+    education: "Eğitim",
+    interests: "İlgi alanları",
+    approach: "Yaklaşım",
+    direction: "Hedef",
+    now: "Şu an",
+  },
+  contact: {
+    headline: "Anlamlı bir şey inşa edelim.",
+    text: "Bir proje, staj ya da sadece bir soru için e-posta yeterli.",
+    email: "E-posta",
+  },
+  footer: {
+    top: "Başa dön",
+    rights: "Tüm hakları saklıdır.",
+  },
+  notes: {
+    intro: "Projeler, öğrendiklerim ve çalışma notlarım.",
+    empty: "Henüz yayınlanmış bir not yok.",
+    back: "Tüm notlar",
+    read: "Oku",
+  },
+  notFound: {
+    title: "Sayfa bulunamadı",
+    text: "Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.",
+    home: "Ana sayfaya dön",
+  },
+};
+
+export default tr;
+export type Dictionary = typeof tr;
