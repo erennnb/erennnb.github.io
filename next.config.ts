@@ -4,6 +4,7 @@ import type { NextConfig } from "next";
 // Not: cacheComponents ve partialPrefetching statik export ile henüz desteklenmiyor.
 const nextConfig: NextConfig = {
   output: "export",
+  devIndicators: false,
   trailingSlash: true,
   images: { unoptimized: true },
   experimental: {
