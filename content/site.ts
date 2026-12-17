@@ -24,7 +24,7 @@ export const site = {
 
   location: { tr: "Ankara, Türkiye", en: "Ankara, Türkiye" } satisfies L,
 
-  // TODO: Eren onaylasın — bu satırı Eren söylemedi, düzenlenebilir placeholder.
+  // Eren onayladı (2026-12-18).
   availability: {
     tr: "Staj ve proje işbirliklerine açık",
     en: "Open to internships and project collaborations",

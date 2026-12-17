@@ -4,10 +4,8 @@ date: 2026-12-18
 lang: tr
 summary: "Projelerimi tek bir yerde, hesaplarıyla ve hatalarıyla birlikte göstermek için."
 tags: [portföy, not]
-draft: true
+draft: false
 ---
-
-<!-- TASLAK — Eren onaylamadan yayınlanmayacak. Yayınlamak için yukarıdaki draft: true satırını draft: false yap. -->
 
 Aksaray Üniversitesi'nde Elektrik-Elektronik Mühendisliği 2. sınıf öğrencisiyim. Kasım 2026'da C ve PCB tasarımını kendi kendime öğrenmeye başladım ve yaptığım kartları GitHub'da belgelemeye başladım.
 
