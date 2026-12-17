@@ -6,6 +6,8 @@ import "../globals.css";
 import { site } from "@/content/site";
 import { getDictionary, isLocale, locales } from "@/dictionaries";
 import { pageMeta } from "@/lib/seo";
+import { MotionProvider } from "@/components/motion-provider";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
 export const dynamicParams = false;
@@ -37,8 +39,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   return (
     <html lang={lang} className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="bg-bg text-fg">
-        <SiteHeader lang={lang} dict={getDictionary(lang)} name={site.name} initials={site.initials} />
-        {children}
+        <MotionProvider>
+          <SiteHeader lang={lang} dict={getDictionary(lang)} name={site.name} initials={site.initials} />
+          {children}
+          <SiteFooter dict={getDictionary(lang)} />
+        </MotionProvider>
       </body>
     </html>
   );
