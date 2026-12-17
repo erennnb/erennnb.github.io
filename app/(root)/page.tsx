@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- Bu sayfa Next yönlendiricisinin dışında; düz <a> bilinçli. */
 // Statik export'ta sunucu yönlendirmesi yok: meta refresh + JS ile /tr/'ye gönder.
 export default function RootRedirect() {
   return (

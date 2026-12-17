@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Yerel araçlar (git'e girmez)
+    ".claude/**",
+    "design-system/**",
+    "_tasarim-onerileri/**",
   ]),
 ]);
 
