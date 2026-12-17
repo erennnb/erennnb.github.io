@@ -4,9 +4,10 @@ import { projectNumber, projects } from "@/content/projects";
 import type { Locale, Project } from "@/content/types";
 import { t, type Dictionary } from "@/dictionaries";
 import { ProjectImage } from "./project-image";
+import { Reveal } from "./reveal";
 import { SectionHeader } from "./section-header";
 
-function Sheet({ project, lang, dict, priority }: { project: Project; lang: Locale; dict: Dictionary; priority: boolean }) {
+export function ProjectSheet({ project, lang, dict }: { project: Project; lang: Locale; dict: Dictionary }) {
   return (
     <article>
       <Link
@@ -25,11 +26,10 @@ function Sheet({ project, lang, dict, priority }: { project: Project; lang: Loca
           lang={lang}
           placeholderLabel={dict.work.noImage}
           hover
-          priority={priority}
         />
         <div className="flex grow flex-col gap-4 border-t border-line px-5 pb-5 pt-5 md:px-6 md:pb-6">
           <div className="flex items-start justify-between gap-6">
-            <h3 className="text-cell font-medium text-fg">{t(project.title, lang)}</h3>
+            <h3 className="text-cell font-semibold text-fg">{t(project.title, lang)}</h3>
             <ArrowRight
               aria-hidden
               strokeWidth={1.5}
@@ -38,7 +38,7 @@ function Sheet({ project, lang, dict, priority }: { project: Project; lang: Loca
           </div>
           <p className="max-w-[52ch] text-[0.9375rem] leading-relaxed text-fg-2">{t(project.summary, lang)}</p>
           <p className="label mt-auto pt-2 text-fg-2">
-            {dict.categories[project.category]}
+            <span className="label-strong">{dict.categories[project.category]}</span>
             {project.stack.length > 0 && <span className="text-muted"> — </span>}
             {project.stack.join(" · ")}
           </p>
@@ -55,27 +55,26 @@ export function SelectedWork({ lang, dict }: { lang: Locale; dict: Dictionary })
     <section id="work" aria-labelledby="work-title" className="mt-24 md:mt-36">
       <SectionHeader
         id="work"
-        index="01"
         title={dict.sections.work}
         aside={`${String(projects.length).padStart(2, "0")} ${lang === "tr" ? "proje" : "projects"}`}
       />
-      <div className="cells md:grid-cols-2">
-        {featured.map((p, i) => (
-          <Sheet key={p.slug} project={p} lang={lang} dict={dict} priority={i < 2} />
+      <Reveal className="cells md:grid-cols-2">
+        {featured.map((p) => (
+          <ProjectSheet key={p.slug} project={p} lang={lang} dict={dict} />
         ))}
-      </div>
+      </Reveal>
 
       {rest.length > 0 && (
         <div className="mt-16 border-t border-line md:mt-24">
-          <h3 className="label pad border-b border-line text-fg-2">{dict.sections.workIndex}</h3>
+          <h3 className="subhead pad border-b border-line">{dict.sections.workIndex}</h3>
           <table className="w-full border-collapse text-left">
-            <thead className="label hidden text-fg-2 md:table-header-group">
+            <thead className="label label-strong hidden md:table-header-group">
               <tr className="border-b border-line">
                 <th scope="col" className="w-[10rem] px-6 py-3 font-normal">
-                  No
+                  {dict.work.number}
                 </th>
                 <th scope="col" className="px-6 py-3 font-normal">
-                  {lang === "tr" ? "Proje" : "Project"}
+                  {dict.work.project}
                 </th>
                 <th scope="col" className="px-6 py-3 font-normal">
                   {dict.work.category}

@@ -17,9 +17,10 @@
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
-  --text-display: clamp(3.25rem, 1.2rem + 8vw, 9.5rem);
-  --text-display--line-height: 0.9;
-  --text-display--letter-spacing: -0.055em;
+  /* Hero başlığı: kontrollü boyut (dev afiş yazısı yok) */
+  --text-hero: clamp(2.25rem, 1.4rem + 2.8vw, 4.25rem);
+  --text-hero--line-height: 1;
+  --text-hero--letter-spacing: -0.045em;
   --text-title: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
   --text-title--line-height: 1.05;
   --text-title--letter-spacing: -0.035em;
@@ -99,6 +100,115 @@
     line-height: var(--text-label--line-height);
     letter-spacing: var(--text-label--letter-spacing);
     text-transform: uppercase;
+  }
+
+  /* Metadata etiketleri başlık görevi görüyorsa daha açık renk */
+  .label-strong {
+    color: var(--color-accent);
+  }
+
+  /* Bölüm içi alt başlık: Eğitim, İlgi alanları, Kullanıyorum … */
+  .subhead {
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--color-fg);
+  }
+  @media (min-width: 768px) {
+    .subhead {
+      font-size: 1.25rem;
+    }
+  }
+
+  /* Alt başlığın yanındaki küçük mono numara */
+  .subhead-index {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--color-muted);
+  }
+
+  /* Uzun metin (yazılar, proje detayları) */
+  .prose-b {
+    color: var(--color-fg-2);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+  .prose-b > * + * {
+    margin-top: 1.25em;
+  }
+  .prose-b h2,
+  .prose-b h3 {
+    color: var(--color-fg);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+    margin-top: 2.25em;
+  }
+  .prose-b h2 {
+    font-size: 1.5rem;
+  }
+  .prose-b h3 {
+    font-size: 1.25rem;
+  }
+  .prose-b strong {
+    color: var(--color-fg);
+    font-weight: 600;
+  }
+  .prose-b a {
+    color: var(--color-fg);
+    text-decoration: underline;
+    text-decoration-color: var(--color-line);
+    text-underline-offset: 0.25em;
+  }
+  .prose-b a:hover {
+    text-decoration-color: currentColor;
+  }
+  .prose-b ul {
+    list-style: none;
+    padding: 0;
+  }
+  .prose-b ul > li {
+    position: relative;
+    padding-left: 1.25em;
+  }
+  .prose-b ul > li + li {
+    margin-top: 0.5em;
+  }
+  .prose-b ul > li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--color-muted);
+  }
+  .prose-b code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    color: var(--color-fg);
+    background: var(--color-bg-2);
+    padding: 0.1em 0.35em;
+  }
+  .prose-b pre {
+    background: var(--color-bg-2);
+    border: 1px solid var(--color-line);
+    padding: 1rem 1.25rem;
+    overflow-x: auto;
+  }
+  .prose-b pre code {
+    background: none;
+    padding: 0;
+  }
+  .prose-b blockquote {
+    border-left: 1px solid var(--color-accent);
+    padding-left: 1.25rem;
+    color: var(--color-accent);
+  }
+  .prose-b img {
+    max-width: 100%;
+    height: auto;
   }
 
   .link-u {

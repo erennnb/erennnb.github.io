@@ -19,6 +19,8 @@ const tr = {
     language: "Dil",
   },
   hero: {
+    latest: "Son çalışma",
+    now: "Şu an",
     explore: "Çalışmalarımı incele",
     location: "Konum",
     availability: "Durum",
@@ -34,6 +36,9 @@ const tr = {
     notes: "Notlar",
   },
   work: {
+    project: "Proje",
+    number: "No",
+    allWork: "Tüm çalışmalar",
     viewProject: "Projeyi incele",
     repo: "GitHub reposu",
     year: "Yıl",
@@ -70,6 +75,7 @@ const tr = {
     noGallery: "Bu proje için henüz görsel eklenmedi — placeholder.",
   },
   about: {
+    hobby: "Hobi",
     education: "Eğitim",
     interests: "İlgi alanları",
     approach: "Yaklaşım",

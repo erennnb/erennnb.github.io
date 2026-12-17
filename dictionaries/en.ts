@@ -21,6 +21,8 @@ const en: Dictionary = {
     language: "Language",
   },
   hero: {
+    latest: "Latest work",
+    now: "Now",
     explore: "Explore my work",
     location: "Location",
     availability: "Status",
@@ -36,6 +38,9 @@ const en: Dictionary = {
     notes: "Notes",
   },
   work: {
+    project: "Project",
+    number: "No",
+    allWork: "All work",
     viewProject: "View project",
     repo: "GitHub repository",
     year: "Year",
@@ -72,6 +77,7 @@ const en: Dictionary = {
     noGallery: "No images added for this project yet — placeholder.",
   },
   about: {
+    hobby: "Hobby",
     education: "Education",
     interests: "Interests",
     approach: "Approach",
